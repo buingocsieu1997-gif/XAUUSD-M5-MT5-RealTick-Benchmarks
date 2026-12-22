@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://buingocsieu1997-gif.github.io/XAUUSD-M5-MT5-RealTick-Benchmarks/sitemap.xml
