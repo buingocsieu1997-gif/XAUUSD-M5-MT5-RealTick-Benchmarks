@@ -10,7 +10,7 @@
 ## Why This Research Matters
 Most Gold (XAUUSD) M5 trading bots look great on 3-month `1m OHLC` tests, then blow up when tested across **16+ months of real tick data with 100ms execution slippage**—including the **Oct 21–22, 2025 `-$292` Gold flash crash**. We stress-tested 25+ architectures (Fixed TP, Trailing Stops, Counter-Trend Grids, BuyStop/SellStop OCO Breakouts, Simultaneous Buy+Sell Hedges, Rebate Churning, and Zone Recovery) on real KVB Prime MT5 tick history (`Model=4` + `ExecutionMode=100`).
 
-Below are the **4 v1.1 hardened architectures that survived our unified 16-month audit and achieved consistent risk-adjusted growth**.
+Below are our flagship **SieuBui Gold SMC Liquidity M5 (v2.1)** and the **4 v1.1 hardened architectures that survived our unified 16-month audit and achieved consistent risk-adjusted growth**.
 
 > **v1.1 Safety Audit Upgrade:**
 > - **ZoneRecovery M5 (v1.1):** Fixed a rollover orphan-leg close bug when baskets straddled daily rollover.
@@ -23,6 +23,7 @@ Below are the **4 v1.1 hardened architectures that survived our unified 16-month
 
 | Expert Advisor | Core Architecture | Period | Trades | Win% | Profit Factor | Max DD | Recovery | Net Return | Instant Download |
 |---|---|---|---:|---:|---:|---:|---:|---|---|
+| **SieuBui Gold SMC Liquidity M5 (v2.1)** | ICT FVG + Displacement + Session VWAP + Dual H1 EMA(20/50) + Auto-Capital `$1k-$100k+` *(Zero Grid/Martingale)* | **16M** (`2025.08–2026.12`, 100% RT) / **2Y** (69% RT) | 124–127 (16M) / 200 (2Y) | 52.0–52.8% (16M) | **2.13–2.36** (16M) / **1.87** (2Y) | **3.88–4.48%** (`$5k-$100k`) / **8.92%** (`$1k`) | **6.41–6.83** (16M) / **7.38** (2Y) | **+104.1%** (`$10k` Growth 1%) / **+50.3%** (2Y) | [Gumroad ($79)](https://sieubuiquant.gumroad.com/l/xauusd-m5-smc-liquidity-mt5-ea) · [Whop ($79)](https://whop.com/sieubui-quant/sieubui-gold-smc-liquidity-m5-v2-1/) |
 | **SieuBui Gold PropFirm M5** | HMA 20 + Tick Vol 2.2x + H1 EMA50 + ATR Partial TP/BE + `-2%` Daily Loss Guard *(Zero Grid/Martingale)* | **16 Months** (`2025.08–2026.12`) | 263 | 55.51% | **1.41** | **4.78%** EqDD *(4.26% BalDD)* | **2.87** | **+$15,323 (+15.3%)** | [Get PropFirm M5 ($59)](https://sieubuiquant.gumroad.com/l/xauusd-m5-propfirm-mt5-ea) |
 | **SieuBui Gold CentGrid M5 (v1.1)** | H1 EMA50 + M5 RSI Extreme + Expanding ATR Step (`1.15x`) + Gentle `1.30x` Mult *(0.02L + Margin Guard)* | **16 Months** (`2025.08–2026.12`) | 308 | 77.27% | **2.37** | **18.8–36.8%** EqDD *(4.7–8.8% BalDD)* | 1.00 | **+19.3% to +38.5%** *(17/17 mos+)* | [Get CentGrid M5 ($49)](https://sieubuiquant.gumroad.com/l/xauusd-m5-centgrid-mt5-ea) |
 | **SieuBui Gold ZoneRecovery M5 (v1.1)** | H1 EMA50 + M5 RSI + Pending `BuyStop/SellStop` Zone Recovery *(Orphan-Leg Fix + Profitable-First Exit)* | **16 Months** (`2025.08–2026.12`) | 960 | 68.23% | **1.16** | **18.06%** EqDD *(23.76% BalDD)* | **3.62** | **+$6,544 (+65.4%)** *(15/17 mos+)* | [Get ZoneRecovery M5 ($49)](https://sieubuiquant.gumroad.com/l/xauusd-m5-zonerecovery-mt5-ea) |
@@ -32,6 +33,17 @@ Below are the **4 v1.1 hardened architectures that survived our unified 16-month
 ---
 
 ## Verified MT5 Strategy Tester Equity Curves
+
+### Flagship: SMC Liquidity M5 (v2.1) — Auto-Capital `$1k–$100k+` (Zero Grid / Zero Martingale)
+- **Multi-Capital & Stress-Test Verification (`Model=4` Real Ticks + `100ms` Delay):**
+  - **Auto-Capital Scaling (`$1k–$100k+`):** EqDD **3.88–4.48%** on `$5k–$100k` accounts (**8.92%** on `$1k` micro-capital), **PF 2.13–2.36**, Recovery **6.41–6.83**, **Max 4 consecutive losses**.
+  - **`$10k` Growth (1% Risk, 16M 100% RT):** **+104.1%** net return | **PF 2.36** | Win 52.0–52.8% | EqDD **<4.5%**.
+  - **Harsh Broker Stress Test (`1:30` Leverage + `250ms` Execution Delay):** **PF 2.27** — edge holds even under strict prop-firm / EU leverage and severe slippage.
+  - **Out-of-Sample & 2-Year Transparency:** **OOS `2025.01–2025.08`** (3% RT): **PF 1.18**, **+4.0%**, 5/8 months positive | **Full 2Y** (69% RT): **PF 1.87**, **+50.3%**, EqDD **4.50%**, Recovery **7.38**.
+- **Get Instant `.ex5` + `.set` Presets:** [Gumroad ($79)](https://sieubuiquant.gumroad.com/l/xauusd-m5-smc-liquidity-mt5-ea) · [Whop ($79)](https://whop.com/sieubui-quant/sieubui-gold-smc-liquidity-m5-v2-1/)
+
+![SMC Liquidity M5 v2.1 Auto-Capital $10k Growth 16M Real Tick Curve](SMC_V21_Auto_10K_Growth.png)
+![SMC Liquidity M5 v2.1 Auto-Capital $10k Safe 16M Real Tick Curve](SMC_V21_Auto_10K_Safe.png)
 
 ### 1. Prop-Firm Ready (`PF3` — 16 Full Months Real Ticks + `100ms`, `$100k`, `0.5%` Risk)
 - **Metrics (`2025.08.20–2026.12.26`):** 263 trades | Win 55.51% | **PF 1.41** | **+$15,323 (+15.3%)** | EqDD **4.78%** *(BalDD 4.26%)* | Recovery **2.87**
