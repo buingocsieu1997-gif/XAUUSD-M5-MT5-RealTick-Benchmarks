@@ -3,6 +3,7 @@
 > **100% Empirical MetaTrader 5 Strategy Tester Benchmarks (`Every Tick Based on Real Ticks` + `100ms` Execution Delay) on XAUUSD (Gold) M5 — Unified 16-Month High-Volatility Audit (`2025.08.20 – 2026.12.26`).**
 > 🎁 **Free Demo-Only Trial (`$0+`) + Full Audit Report:** [Download Free Demo on Gumroad](https://sieubuiquant.gumroad.com/l/free-xauusd-m5-mt5-ea-demo)
 > 🚀 **Official Storefront (Instant `.ex5` + `.set` Delivery):** [https://sieubuiquant.gumroad.com/](https://sieubuiquant.gumroad.com/)
+> 🎬 **Watch the 72-Second 16-Month Real-Tick Video Audit:** [Facebook Reel](https://www.facebook.com/reel/2413848229427880/) · [Live Video Preview on Gumroad Bundle](https://sieubuiquant.gumroad.com/l/xauusd-m5-mt5-ea-bundle) · [Whop Storefront](https://whop.com/sieubui-quant/)
 
 ---
 
