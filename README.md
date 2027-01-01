@@ -1,7 +1,7 @@
 # XAUUSD M5 MetaTrader 5 (MQL5) — Real-Tick + 100ms Delay Stress-Test Benchmarks
 
-> **100% Empirical MetaTrader 5 Strategy Tester Benchmarks (`Every Tick Based on Real Ticks` + `100ms` Execution Delay) on XAUUSD (Gold) M5.**  
-> 🎁 **Free Demo-Only Trial (`$0+`) + Full 2-Year Report:** [Download Free Demo on Gumroad](https://sieubuiquant.gumroad.com/l/free-xauusd-m5-mt5-ea-demo)  
+> **100% Empirical MetaTrader 5 Strategy Tester Benchmarks (`Every Tick Based on Real Ticks` + `100ms` Execution Delay) on XAUUSD (Gold) M5.**
+> 🎁 **Free Demo-Only Trial (`$0+`) + Full 2-Year Report:** [Download Free Demo on Gumroad](https://sieubuiquant.gumroad.com/l/free-xauusd-m5-mt5-ea-demo)
 > 🚀 **Official Storefront (`$49` Cent Starter · `$99` Pro All-Capital · `$199` VIP Bundle):** [Gumroad](https://sieubuiquant.gumroad.com/l/xauusd-m5-smc-liquidity-mt5-ea) · [Whop](https://whop.com/sieubui-quant/sieubui-gold-smc-liquidity-m5-v2-1/)
 
 ---
@@ -28,6 +28,33 @@ Most Gold (XAUUSD) M5 trading bots look great on 3-month `1m OHLC` tests, then b
 ![SMC Liquidity M5 v2.1 $50–$100 Cent Compounding Cover](SMC_V21_Cent50_100_Cover.png)
 ![SMC v2.1 $100 Cent 2Y Real-Tick Curve](SMC_2Y_10K_R30.png)
 ![SMC v2.1 $50 Cent 2Y Real-Tick Curve](SMC_2Y_5K_R30.png)
+
+---
+
+## New: All-In-One Hybrid EA (`$10` Cent = `1,000 USC` | Zero Grid / Zero Martingale)
+
+Combines two anti-correlated, non-repaint engines (`SMC v2.1 Silver Bullet 07–09` + `M15+M5 VolMTF + Volume-Gated Positive DCA`) with an Anti-Conflict Guard, Anti-Drawdown Risk Shield (`DD>=20% -> 0.60x`, `DD>=35% -> 0.35x`), and optional Hard Target Multiplier (`x5`).
+
+![All-In-One Hybrid EA $10 Cent Dashboard](./AllInOne_Hybrid_10USD_205x_Dashboard.png)
+
+![MT5 Strategy Tester Native Proof](./AllInOne_Hybrid_MT5_Native_Proof.png)
+
+![MT5 Visual Mode Screenshot](./AllInOne_Visual_MT5_Screenshot.png)
+
+### Continuous Compounding & Unseen OOS (`Model=4`, `1,000 USC`, `1:1000`, `100ms`)
+| Run | Period (Quality) | Trades (`SMC/MV`) | Final Balance | Multiplier | PF | Max EqDD | PosM | Cap20 |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `AIO_2Y_R6` | `2025.01–2026.12` (`69% RT`) | `357` (`204/153`) | `87,339 USC ($873.39)` | **`87.34x`** | **`1.80`** | `39.08%` | `14/24` | `0` |
+| `AIO_2Y_R8` | `2025.01–2026.12` (`69% RT`) | `357` (`204/153`) | `205,834 USC ($2,058.34)` | **`205.83x`** | `1.71` | `44.26%` | `14/24` | `2` |
+| `AIO_16M_R8` | `2025.08–2026.12` (`100% RT`) | `211` (`128/83`) | `186,942 USC ($1,869.42)` | **`186.94x`** | `1.72` | `44.57%` | `10/17` | `2` |
+| `AIO_16M_R10` | `2025.08–2026.12` (`100% RT`) | `211` (`128/83`) | `238,227 USC ($2,382.27)` | **`238.23x`** | `1.66` | `48.46%` | `10/17` | `8` |
+| `AIO_OOS_R8` | `2025.01–2025.08` (`3% RT`) | `146` (`76/70`) | `1,452 USC ($14.52)` | **`1.45x` (+45.2%)** | `1.10` | `51.16%` | `4/8` | `0` |
+
+### 8 Independent `$10` Cent Bullets (`Target = 5.0x`, `100% Real Ticks`)
+- **`7/8 HIT x5 ($50.00)` | `0/8 Blow-Up` | `1/8 Open (-$0.21, 58.7d window)`**
+- **Total Net:** `+$280.39` on `$80` bullets (`EV = +$35.05 / $10`) | Avg Hit: `97.2d` (Fastest: `AIO5_04` `17.5d`, `9/10` win, `PF 3,603.88`)
+
+*Disclosure: Historical MT5 Model=4 simulation results do not guarantee future profits. Trading leveraged XAUUSD carries significant risk of loss. Always test on Demo/Cent first.*
 
 ---
 
