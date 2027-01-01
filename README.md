@@ -58,6 +58,27 @@ Combines two anti-correlated, non-repaint engines (`SMC v2.1 Silver Bullet 07–
 
 ---
 
+## 1:1 Preset Proof Gallery (Every `.set` File Paired With Official MT5 Report & Graph)
+
+Every `.set` file shipped in our **Pro v2.2 (`$99`, 2 Non-Martingale EAs)** and **VIP Full Bundle (`$199`, 7 MT5 EAs)** packages includes its authentic MetaTrader 5 `Model=4` Real-Tick Report + native Balance Graph PNG:
+
+| EA | Preset (`.set`) | Target Capital | Key Result | Official MT5 Report + Graph |
+| :--- | :--- | :--- | :--- | :--- |
+| **All-In-One Hybrid** | `Cent10_1000USC_AllInOne_Hybrid_Compound.set` | `$10` Cent (`1K USC`) | `2Y: 205.83x · 16M 100% RT: 186.94x · OOS: +45.2%` | [2Y](./MT5_Report_AIO_2Y_R8.png) · [16M](./MT5_Report_AIO_16M_R8.png) · [OOS](./MT5_Report_AIO_OOS_R8.png) |
+| **All-In-One Hybrid** | `Cent10_1000USC_AllInOne_Hybrid_R6_ZeroCap.set` | `$10` Cent (`1K USC`) | `2Y: 87.34x · PF 1.80 · DD 39.08% · 0 Cap` | [2Y R6](./MT5_Report_AIO_2Y_R6.png) |
+| **All-In-One Hybrid** | `Cent10_1000USC_AllInOne_Hybrid_x5_Bullet.set` | `$10` Cent (`1K USC`) | `7/8 HIT x5 · 0/8 Blow-Up · EV +$35.05/$10` | [Bullet #4](./MT5_Report_AIO5_04_20260302.png) · [Bullet #7](./MT5_Report_AIO5_07_20260901.png) |
+| **M15 VolMTF + PosDCA** | `M15_VolMTF_PosDCA_1000_Best.set` | `$1,000` Standard | `2Y: PF 2.58, +84.1%, DD 3.58% (16M: PF 3.31)` | [2Y](./MT5_Report_MV_2Y_BEST_L1000.png) · [16M](./MT5_Report_MV_16M_BEST_L1000.png) |
+| **M15 VolMTF + PosDCA** | `M15_VolMTF_PosDCA_1000_HighROI.set` | `$1,000` Standard | `2Y: PF 2.01, +145.7%, DD 10.43%` | [2Y](./MT5_Report_MV_2Y_HIGHROI_L1000.png) |
+| **M15 VolMTF + PosDCA** | `M15_VolMTF_PosDCA_1000_Risk2Pct.set` | `$1,000` Standard | `2Y: PF 1.86, +127.4%, DD 8.74%` | [2Y](./MT5_Report_MV_2Y_BEST_RISK2PCT.png) |
+| **M15 VolMTF + PosDCA** | `Cent10_1000USC_M15Vol_R12_Aggressive.set` | `$10` Cent (`1K USC`) | `2Y: 65.88x · PF 1.45 · DD 44.0% · MaxCL 3` | [2Y](./MT5_Report_C10_MV_2Y_R12.png) |
+| **SMC v2.1** | `SMC_V21_Cent50_100_R20_Safe.set` | `$50–$100` Cent | `2Y: PF 2.00, +351.7%, DD 16.86%` | [2Y](./MT5_Report_SMC_2Y_10K_R20.png) |
+| **SMC v2.1** | `SMC_V21_Cent50_100_R30_Balanced.set` | `$50–$100` Cent | `2Y: PF 2.05, +765.0%, DD 24.42%` | [2Y](./MT5_Report_SMC_2Y_10K_R30.png) |
+| **SMC v2.1** | `SMC_V21_Cent50_100_R40_HighGrowth.set` | `$50–$100` Cent | `2Y: PF 2.07, +1,436.9%, DD 31.34%` | [2Y](./MT5_Report_SMC_2Y_10K_R40.png) |
+
+![Sample Proof — AIO_16M_R8 Official MT5 Report](./MT5_Report_AIO_16M_R8.png)
+
+---
+
 ## Verified Benchmark Summary (`Model=4` Real Ticks + `100ms` Delay)
 
 | Expert Advisor | Core Architecture | Period | Trades | Win% | Profit Factor | Max DD | Recovery | Instant Download |
